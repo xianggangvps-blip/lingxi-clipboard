@@ -2,13 +2,15 @@
 
 <h1 align="center">灵犀剪贴板</h1>
 
+<p align="center"><strong>v2.0.3 正式版</strong> · <a href="docs/release-notes.md">版本说明</a> · <a href="docs/validation.md">验证范围</a></p>
+
 <p align="center"><strong>手机复制，电脑粘贴。电脑上的小图，也能带到手机。</strong></p>
 <p align="center">Windows ⇄ Android 手机与平板 · 同一局域网 · 无需云端账号</p>
 
 <p align="center"><a href="docs/guide.md">开始使用</a> · <a href="docs/design.md">为什么这样设计</a> · <a href="SECURITY.md">隐私与安全</a> · <a href="docs/build.md">从源码构建</a> · <a href="CHANGELOG.md">更新记录</a></p>
 
 > [!IMPORTANT]
-> **2.0.3 RC4 是候选版。** 应用内名称为「菲比啾比」。密码、验证码和截图都可能同步，并在收发设备上加密保留到手动删除。第一次请用无敏感信息的样本试用。只配对你信任的设备。
+> **隐私提醒**　应用内名称为「菲比啾比」。密码、验证码和截图都可能同步，并在收发设备上加密保留到手动删除。首次使用请只配对可信设备，并用无敏感信息的样本验证。源码与提交历史的独立隐私审查尚未完成。
 
 ## 今天能用它做什么
 
@@ -22,7 +24,7 @@
 
 ## 第一次连接
 
-1. 在仓库的 **Releases** 中选择标注版本的应用套件。若还没有发布附件，可查看[构建指南](docs/build.md)。GitHub 的 Source code 压缩包只提供源码。
+1. 本仓库当前提供源码和文档，尚未在 GitHub 发布安装包。已有同版本应用套件可直接进行下一步。自行编译请看[构建指南](docs/build.md)，注意开发签名和原安装包可能不同。
 2. 在 Windows 解压完整套件，运行 `JinTie.exe`。在 Android 安装 `JinTie.apk`。初次手动同步无需打开开发者选项。
 3. 两端接入同一个可信局域网。电脑点「开始配对」，手机点「查找电脑」。两边的 **八位数字完全相同** 时，再分别确认。
 4. 手机复制 `星光 000719 🌙`，点通知里的「发到电脑」，在电脑记事本粘贴。再从电脑复制另一段文字验证反向收件。
