@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.jintie.lan" android:versionCode="9" android:versionName="2.0.3">
+  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <application android:label="菲比啾比" android:allowBackup="false" android:usesCleartextTraffic="false" android:icon="@mipmap/courier" android:theme="@style/Console">
+    <provider android:name=".Picture" android:authorities="cn.jintie.lan.image" android:grantUriPermissions="true" android:exported="false"/>
+    <activity android:name=".SharePicture" android:label="菲比啾比" android:exported="true" android:excludeFromRecents="true" android:theme="@android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <intent-filter>
+          <action android:name="android.intent.action.SEND"/>
+          <category android:name="android.intent.category.DEFAULT"/>
+          <data android:mimeType="image/*"/>
+        </intent-filter>
+    </activity>
+    <provider android:name=".LocalPort" android:authorities="cn.jintie.lan.usb" android:exported="true" android:permission="android.permission.DUMP" android:grantUriPermissions="false"/>
+    <activity android:name=".QuickSend" android:exported="false" android:excludeFromRecents="true" android:noHistory="true" android:theme="@android:style/Theme.Material.Light.Dialog.NoActionBar"/>
+    <activity android:name=".Home" android:exported="true" android:launchMode="singleTop">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+    <service android:name=".Sync" android:foregroundServiceType="connectedDevice" android:exported="false"/>
+    <receiver android:name=".Boot" android:exported="false">
+      <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+    </receiver>
+  </application>
+</manifest>

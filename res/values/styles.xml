@@ -1,0 +1,10 @@
+<resources>
+    <style name="Console" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#365FD6</item>
+        <item name="android:windowBackground">#F1F5FD</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#DCE9FE</item>
+        <item name="android:navigationBarColor">#F1F5FD</item>
+    </style>
+</resources>
